@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ONIX 3.1 (reference names) for the made-up book in package-opf-accessibility-example.xml.
+  This is a fragment, not a complete ONIX message. Copy the <ProductFormFeature>
+  elements into the <DescriptiveDetail> of your own record, after <ProductFormDetail>.
+
+  ProductFormFeatureType says which code list the value comes from:
+    09 = e-publication accessibility detail, List 196
+    12 = hazard warning, List 143
+-->
+<DescriptiveDetail xmlns="http://ns.editeur.org/onix/3.1/reference">
+  <ProductComposition>00</ProductComposition>
+  <ProductForm>ED</ProductForm>
+  <ProductFormDetail>E101</ProductFormDetail>
+
+  <!-- List 196 code 00: Accessibility summary (needs the description) -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>09</ProductFormFeatureType>
+    <ProductFormFeatureValue>00</ProductFormFeatureValue>
+    <ProductFormFeatureDescription>Reflowable text with a linked table of contents and a page list. Informative images have short alternative text. Conformance with WCAG or EPUB Accessibility has not been evaluated.</ProductFormFeatureDescription>
+  </ProductFormFeature>
+
+  <!-- List 196 code 11: Table of contents navigation -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>09</ProductFormFeatureType>
+    <ProductFormFeatureValue>11</ProductFormFeatureValue>
+  </ProductFormFeature>
+
+  <!-- List 196 code 14: Short alternative textual descriptions -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>09</ProductFormFeatureType>
+    <ProductFormFeatureValue>14</ProductFormFeatureValue>
+  </ProductFormFeature>
+
+  <!-- List 196 code 19: Print-equivalent page numbering.
+       Also identify the print edition in <RelatedMaterial>, with a
+       <RelatedProduct> whose <ProductRelationCode> is 13. -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>09</ProductFormFeatureType>
+    <ProductFormFeatureValue>19</ProductFormFeatureValue>
+  </ProductFormFeature>
+
+  <!-- List 196 code 41: Page list navigation -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>09</ProductFormFeatureType>
+    <ProductFormFeatureValue>41</ProductFormFeatureValue>
+  </ProductFormFeature>
+
+  <!-- List 196 code 52: All non-decorative content supports reading without sight -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>09</ProductFormFeatureType>
+    <ProductFormFeatureValue>52</ProductFormFeatureValue>
+  </ProductFormFeature>
+
+  <!-- List 143 code 00: No known hazards or warnings. The type is 12 here, not 09. -->
+  <ProductFormFeature>
+    <ProductFormFeatureType>12</ProductFormFeatureType>
+    <ProductFormFeatureValue>00</ProductFormFeatureValue>
+  </ProductFormFeature>
+
+  <!-- <TitleDetail>, contributors, <Language> and the rest of your record follow here. -->
+</DescriptiveDetail>
